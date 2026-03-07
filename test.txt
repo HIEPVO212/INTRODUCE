@@ -1,0 +1,81 @@
+A<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Giới Thiệu Bản Thân</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f0f2f5;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+        .card {
+            background-color: white;
+            border-radius: 15px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+            padding: 30px;
+            width: 350px;
+            text-align: center;
+        }
+        .image-frame {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            border: 5px solid #007bff;
+            margin: 0 auto 20px;
+            overflow: hidden;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: #eee;
+        }
+        .image-frame img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        h1 {
+            margin: 10px 0;
+            color: #333;
+            font-size: 24px;
+        }
+        .info {
+            text-align: left;
+            margin-top: 20px;
+            border-top: 1px solid #eee;
+            padding-top: 15px;
+        }
+        .info p {
+            margin: 8px 0;
+            color: #555;
+        }
+        .info strong {
+            color: #007bff;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <!-- Khung hình ảnh -->
+        <div class="image-frame">
+            <!-- Thay link ảnh của bạn vào đây -->
+            <img src="https://via.placeholder.com/150" alt="Ảnh đại diện">
+        </div>
+
+        <h1>GIỚI THIỆU</h1>
+
+        <div class="info">
+            <p><strong>Họ và tên:</strong> Nguyễn Văn A</p>
+            <p><strong>Năm sinh:</strong> 2000</p>
+            <p><strong>Địa chỉ:</strong> Hà Nội, Việt Nam</p>
+        </div>
+    </div>
+
+</body>
+</html>
